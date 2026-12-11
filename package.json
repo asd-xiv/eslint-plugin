@@ -79,5 +79,8 @@
   },
   "peerDependencies": {
     "eslint": "^9"
+  },
+  "engines": {
+    "node": "^26.13.0"
   }
 }
