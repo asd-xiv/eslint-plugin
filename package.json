@@ -1,6 +1,6 @@
 {
   "name": "@asd14/eslint-plugin",
-  "version": "3.5.0",
+  "version": "4.0.0",
   "description": "ESLint rules for overly fidgety namers",
   "license": "MIT",
   "sideEffects": false,
