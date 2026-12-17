@@ -1,7 +1,7 @@
-import { expandOptionKeys, runChecks } from "@u/resolve-checks.js"
-import type { RuleOption } from "@u/resolve-checks.js"
 import type { Expression, ThrowStatement } from "acorn"
 import type { Rule } from "eslint"
+import { expandOptionKeys, runChecks } from "#self/utils/resolve-checks.ts"
+import type { RuleOption } from "#self/utils/resolve-checks.ts"
 
 /**
  * Extract the error class name and arguments from a throw statement node.

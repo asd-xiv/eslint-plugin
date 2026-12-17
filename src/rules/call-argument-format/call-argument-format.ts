@@ -1,7 +1,7 @@
-import { expandOptionKeys, runChecks } from "@u/resolve-checks.js"
-import type { RuleOption } from "@u/resolve-checks.js"
 import type { CallExpression, Expression } from "acorn"
 import type { Rule } from "eslint"
+import { expandOptionKeys, runChecks } from "#self/utils/resolve-checks.ts"
+import type { RuleOption } from "#self/utils/resolve-checks.ts"
 
 /**
  * Extract the function name and arguments from a call expression node.

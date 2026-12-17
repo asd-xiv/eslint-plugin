@@ -1,5 +1,5 @@
-import { evaluateArgument } from "@u/stringify-expression.js"
 import type { Expression } from "acorn"
+import { evaluateArgument } from "./stringify-expression.js"
 
 type RuleOption = {
   mode?: "or" | "and"

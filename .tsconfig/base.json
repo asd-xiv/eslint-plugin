@@ -3,9 +3,10 @@
   "extends": "@asd14/ts-config/targets/node",
   "compilerOptions": {
     "rootDir": "../",
-    "paths": {
-      "@u/*": ["../src/utils/*"]
-    }
+    // Resolve the package's `#self/*` imports to src/, as the tests do with
+    // `node --conditions=@asd14/eslint-plugin/source`. The condition carries
+    // the package's name, because Node applies it to every package
+    "customConditions": ["@asd14/eslint-plugin/source"]
   },
   "exclude": ["../node_modules", "../dist", "../coverage"]
 }
