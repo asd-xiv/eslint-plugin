@@ -10,6 +10,7 @@
   "exclude": [
     "../src/**/*.test.ts",
     "../src/**/*.estest.ts",
+    "../src/_test-utils",
     "../node_modules",
     "../dist",
     "../coverage"

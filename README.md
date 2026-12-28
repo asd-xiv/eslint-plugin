@@ -33,10 +33,11 @@ npx skills add asd-xiv/eslint-plugin/.ai
 
 ## Rules
 
-| Rule                                                                        | Description                                        | :wrench: Autofix |
-| :-------------------------------------------------------------------------- | :------------------------------------------------- | :--------------: |
-| [`@asd14/throw-argument-format`](src/rules/throw-argument-format/README.md) | Enforce error message format in `throw` statements |      :x: no      |
-| [`@asd14/call-argument-format`](src/rules/call-argument-format/README.md)   | Enforce argument format in function calls          |      :x: no      |
+| Rule                                                                          | Description                                        | :wrench: Autofix |
+| :---------------------------------------------------------------------------- | :------------------------------------------------- | :--------------: |
+| [`@asd14/throw-argument-format`](src/rules/throw-argument-format/README.md)   | Enforce error message format in `throw` statements |      :x: no      |
+| [`@asd14/call-argument-format`](src/rules/call-argument-format/README.md)     | Enforce argument format in function calls          |      :x: no      |
+| [`@asd14/no-floating-generators`](src/rules/no-floating-generators/README.md) | Disallow discarding the generator a call returns   |      :x: no      |
 
 ## Develop
 

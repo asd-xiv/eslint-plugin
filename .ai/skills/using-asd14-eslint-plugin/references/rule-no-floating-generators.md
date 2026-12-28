@@ -1,0 +1,1 @@
+../../../../src/rules/no-floating-generators/README.md
